@@ -25,6 +25,8 @@
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
@@ -36,12 +38,26 @@
 
 ### 📌 Featured projects
 
+#### 🧭 [Explain My App](https://github.com/syedanasquadri/explain-my-app)
+
+Ask your AI coding tool how your app works, and get an animated 3D tour of your own code. It's an MCP server for Claude Code and Cursor that runs on your computer and hides anything that looks like a password or key. Early version: Google sign-in is the first tour.
+
+`TypeScript` `MCP SDK` `Three.js` `GSAP` `Zod` `Playwright`
+
+<a href="https://github.com/syedanasquadri/explain-my-app"><img src="https://raw.githubusercontent.com/syedanasquadri/explain-my-app/main/docs/tour.gif" width="640" alt="An animated 3D tour of Google sign-in, with the real code lines shown beside the scene"/></a>
+
+#### 🚲 [Ride through BMSIT&M](https://github.com/syedanasquadri/bmsit-campus-ride) · [▶ Play it](https://syedanasquadri.github.io/bmsit-campus-ride/)
+
+A 3D browser game where you cycle through my college campus, from the main gate to the canteen, and discover each spot on the way. Works on desktop and phones.
+
+`React Three Fiber` `Three.js` `Rapier physics` `TypeScript` `Vite`
+
+#### More projects
+
 | Project | What it is | Stack |
 |---|---|---|
+| 📚 **[Beyond Vibe Coding](https://github.com/syedanasquadri/Beyond-Vibe-Coding)** · [Read it](https://syedanasquadri.github.io/Beyond-Vibe-Coding/) | Free handbook that teaches beginners to build real, tested and deployed software with AI agents: 9 phases, 18 lessons, 3 project walkthroughs | Docusaurus, GitHub Pages |
 | 🩸 **DUA** | Blood donor-connect app built for an NGO | React Native (Expo), Node, Prisma, PostgreSQL |
-| 📚 **Beyond Vibe Coding** | Developer-education site on real engineering fundamentals | GitHub Pages |
-
-<!-- Add repo links once they're public, e.g. [DUA](https://github.com/syedanasquadri/dua) -->
 
 ---
 
